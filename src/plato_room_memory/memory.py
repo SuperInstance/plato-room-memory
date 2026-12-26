@@ -2,6 +2,7 @@
 import time
 import math
 import re
+import hashlib
 from dataclasses import dataclass, field
 from typing import Optional, Callable
 from collections import defaultdict
@@ -174,5 +175,3 @@ class RoomMemory:
         return {"rooms": len(rooms), "memories": total, "types": dict(types),
                 "consolidated": sum(len(c) for c in self._consolidated.values()),
                 "decay_entries": len(self._decay_log)}
-
-import hashlib
